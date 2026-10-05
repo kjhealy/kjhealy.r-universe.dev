@@ -24,13 +24,17 @@
         "url": "https://github.com/kjhealy/nycomplaints"
     },
     {
+        "package": "nycdemog",
+        "url": "https://github.com/kjhealy/nycdemog"
+    },
+    {
         "package": "nycmaps",
         "url": "https://github.com/kjhealy/nycmaps"
     },
     {
         "package": "nychex",
         "url": "https://github.com/kjhealy/nychex"
-    },    
+    },
     {
         "package": "nyczips",
         "url": "https://github.com/kjhealy/nyczips"
@@ -58,7 +62,7 @@
     {
         "package": "nycterrain",
         "url": "https://github.com/kjhealy/nycterrain"
-    },    
+    },
     {
         "package": "uscenpops",
         "url": "https://github.com/kjhealy/uscenpops"
