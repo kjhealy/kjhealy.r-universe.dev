@@ -35,6 +35,10 @@
         "package": "nychex",
         "url": "https://github.com/kjhealy/nychex"
     },
+  {
+        "package": "nycpluto",
+        "url": "https://github.com/kjhealy/nycpluto"
+    },
     {
         "package": "nyczips",
         "url": "https://github.com/kjhealy/nyczips"
