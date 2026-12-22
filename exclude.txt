@@ -1,0 +1,8 @@
+# Repos to keep out of packages.json, one per line
+kjhnet
+kjhslides
+kjhutils
+pkgtest
+sourcesans
+zoomchattr
+mypackage
